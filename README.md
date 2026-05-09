@@ -17,7 +17,7 @@ changes can be reviewed before merging.
 5. Open a pull request on GitHub
 6. Merge once approved
 
-## Recources
+## Resources
 
 - [GitHub Docs – About pull requests](https://docs.github.com/en/pull-requests)
 - [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
